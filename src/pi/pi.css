@@ -1,0 +1,8 @@
+body { font-family: "Segoe UI", sans-serif; font-size: 9pt; color: #d8d8d8; background: #2d2d2d; margin: 0; padding: 12px 8px; }
+.row { display: flex; align-items: center; margin: 6px 0; }
+.row label { width: 96px; flex: none; text-align: right; padding-right: 10px; color: #969696; }
+select, input[type=text] { flex: 1; min-width: 0; background: #3d3d3d; color: #d8d8d8; border: none; height: 26px; padding: 0 6px; font-size: 9pt; box-sizing: border-box; }
+input[type=color] { width: 40px; height: 24px; border: none; padding: 0; background: none; }
+input[type=checkbox] { margin: 0; }
+.hint { color: #8a8a8a; margin: 4px 0 8px 106px; line-height: 1.4; }
+.hidden { display: none; }

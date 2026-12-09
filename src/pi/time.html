@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="pi.css">
+</head>
+<body>
+  <div class="row">
+    <label for="hourFormat">Format</label>
+    <select id="hourFormat" data-setting data-default="12">
+      <option value="12">12-hour</option>
+      <option value="24">24-hour</option>
+    </select>
+  </div>
+  <div class="row" id="ampmRow">
+    <label for="ampm">AM / PM</label>
+    <select id="ampm" data-setting data-default="below">
+      <option value="below">Below the time</option>
+      <option value="right">Small, after the time</option>
+      <option value="hide">Hide</option>
+    </select>
+  </div>
+  <div class="row" id="zeroRow">
+    <label for="leadingZero">Leading zero</label>
+    <input type="checkbox" id="leadingZero" data-setting data-default="false">
+  </div>
+  <div class="row">
+    <label for="blink">Blink colon</label>
+    <input type="checkbox" id="blink" data-setting data-default="false">
+  </div>
+  <div class="row">
+    <label for="font">Font</label>
+    <select id="font" data-setting data-default="oswald">
+      <option value="oswald">Oswald (tall, bold)</option>
+      <option value="barlow">Barlow Condensed (clean)</option>
+      <option value="bebas">Bebas Neue (all caps)</option>
+    </select>
+  </div>
+  <div class="row">
+    <label for="background">Background</label>
+    <select id="background" data-setting data-default="lines">
+      <option value="lines">Dark with lines</option>
+      <option value="plain">Dark gradient</option>
+      <option value="black">Black</option>
+    </select>
+  </div>
+  <div class="row">
+    <label for="color">Text color</label>
+    <input type="color" id="color" data-setting data-default="#ffffff">
+  </div>
+<script src="pi.js"></script>
+<script>
+  function onSettingsShown() {
+    const is12 = document.getElementById('hourFormat').value !== '24';
+    document.getElementById('ampmRow').classList.toggle('hidden', !is12);
+    document.getElementById('zeroRow').classList.toggle('hidden', !is12);
+  }
+</script>
+</body>
+</html>

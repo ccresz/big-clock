@@ -1,0 +1,39 @@
+{
+  "Name": "Big Clock",
+  "Version": "1.0.0.0",
+  "Author": "Ccresz",
+  "Description": "A clock that fills the key: big time on one key, the date on others, sized so nothing gets cut off.",
+  "Icon": "imgs/plugin",
+  "Category": "Big Clock",
+  "CategoryIcon": "imgs/category",
+  "CodePath": "bin/plugin.js",
+  "Nodejs": { "Version": "24", "Debug": "disabled" },
+  "SDKVersion": 3,
+  "UUID": "com.ccresz.big-clock",
+  "OS": [{ "Platform": "windows", "MinimumVersion": "10" }],
+  "Software": { "MinimumVersion": "7.1" },
+  "Actions": [
+    {
+      "UUID": "com.ccresz.big-clock.time",
+      "Name": "Big Time",
+      "Icon": "imgs/time",
+      "Tooltip": "The time, as large as the key allows",
+      "PropertyInspectorPath": "pi/time.html",
+      "Controllers": ["Keypad"],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "States": [{ "Image": "imgs/key-time", "ShowTitle": false }]
+    },
+    {
+      "UUID": "com.ccresz.big-clock.date",
+      "Name": "Big Date",
+      "Icon": "imgs/date",
+      "Tooltip": "The date (or part of it), wrapped and sized to fill the key",
+      "PropertyInspectorPath": "pi/date.html",
+      "Controllers": ["Keypad"],
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "States": [{ "Image": "imgs/key-date", "ShowTitle": false }]
+    }
+  ]
+}
